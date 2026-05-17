@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studio Snapshot</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=DM+Sans:opsz,wght@9..40,300;9..40,400&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#0d0d0d;font-family:'DM Sans',sans-serif;width:100%;height:100vh;display:flex;align-items:center;justify-content:center}
+  .snapshot{display:grid;grid-template-columns:repeat(5,1fr);width:100%;border:0.5px solid #1e1e1e;border-radius:10px;overflow:hidden}
+  .kpi{background:#111;padding:22px 20px;display:flex;flex-direction:column;gap:5px;border-right:0.5px solid #1a1a1a;transition:background .2s}
+  .kpi:last-child{border-right:none}
+  .kpi:hover{background:#161616}
+  .kpi-label{font-size:9px;font-weight:400;color:#444;letter-spacing:0.18em;text-transform:uppercase}
+  .kpi-value{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:#d8d8d8;line-height:1;letter-spacing:-0.5px}
+  .kpi-value.warning{color:#9a6010}
+  .kpi-sub{font-size:10px;color:#333;font-weight:400;margin-top:3px}
+  .kpi-sub.hot{color:#7a4010}
+</style>
+</head>
+<body>
+<div class="snapshot">
+  <div class="kpi">
+    <div class="kpi-label">Active Projects</div>
+    <div class="kpi-value">06</div>
+    <div class="kpi-sub">2 en tournage</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">Next Shoot</div>
+    <div class="kpi-value">20 mai</div>
+    <div class="kpi-sub">Bijoux Maison Noir</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">Unpaid</div>
+    <div class="kpi-value warning">3 200 €</div>
+    <div class="kpi-sub hot">Château Pétrus</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">Due This Week</div>
+    <div class="kpi-value">02</div>
+    <div class="kpi-sub">Factures à envoyer</div>
+  </div>
+  <div class="kpi">
+    <div class="kpi-label">Monthly Revenue</div>
+    <div class="kpi-value">8 700 €</div>
+    <div class="kpi-sub">Obj. 12 000 €</div>
+  </div>
+</div>
+</body>
+</html>
